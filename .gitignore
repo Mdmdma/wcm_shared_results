@@ -1,0 +1,27 @@
+# uv
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Scientific data — never commit these
+*.nc
+*.nc4
+*.h5
+*.hdf5
+*.grib
+*.grib2
+
+# Local configs
+.env
+paths.yaml
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/

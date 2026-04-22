@@ -1,0 +1,32 @@
+[project]
+name = "wcm-eval"
+version = "0.0.1"
+description = "Shared WRF model-run evaluation helpers and notebooks."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "xarray",
+    "netcdf4",
+    "matplotlib",
+    "cartopy",
+    "cmocean",
+    "pyyaml",
+    "ipykernel",
+]
+
+[dependency-groups]
+dev = [
+    "ruff",
+    "jupyterlab",
+    "nbstripout",
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["wcm_eval"]
